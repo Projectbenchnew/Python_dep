@@ -1,7 +1,7 @@
 import subprocess
 
 IMAGE_NAME= "sky91win/project1"
-TAG = "t1"
+TAG = "latest"
 
 def create_dockerfile():
    dockerfile_contents= """
