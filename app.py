@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "The Hindu Logo
+    return """The Hindu Logo
 
 Search
 
@@ -215,10 +215,7 @@ Terms of Use
 Privacy Policy
 Copyright© 2026, THG PUBLISHING PVT LTD. or its affiliated companies. All rights reserved.
 
-BACK TO TOPBack to Top
-
-
- 🚀"
+BACK TO TOPBack to Top 🚀"""
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
