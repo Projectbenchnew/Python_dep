@@ -1,6 +1,6 @@
 import subprocess
 
-IMAGE_NAME= "Projec1"
+IMAGE_NAME= "projec1"
 TAG = "t1"
 
 def create_dockerfile():
