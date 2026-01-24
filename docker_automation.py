@@ -22,7 +22,7 @@ def build_image():
    print("Build successfully")
 
 def run():
-  cmd = ["docker", "run", "-d", "--name", IMAGE_NAME, f"{IMAGE_NAME}:{TAG}"]
+  cmd = ["docker", "run", "-d", "--name", "projec1", f"{IMAGE_NAME}:{TAG}"]
   subprocess.run(cmd)
   print("container running")
 
